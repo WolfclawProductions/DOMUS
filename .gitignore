@@ -1,0 +1,21 @@
+# Blender backups and autosaves
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+*.autosave.blend
+quit.blend
+
+# Renders and caches
+Renders/
+*_cache/
+*.bphys
+*.vdb
+
+# Unpacked texture copies Blender makes next to a .blend
+textures_unpacked/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
