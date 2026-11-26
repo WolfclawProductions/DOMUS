@@ -16,6 +16,7 @@ DOMUS is a Blender kit of modular Roman architecture: hand-made walls, doors, wi
 1. Open `DOMUS_Pack_0.4.0.blend` in Blender 5.2.
 2. Each generator has a demo object in the **Generators** collection. Select one and open the Modifier tab to change its settings.
 3. To use a generator in your own file, use **File ▸ Append** and append its demo object.
+4. Check the Wiki for user guides and tutorials.
 
 ## Working with this repository
 
